@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+env/
+venv/
+
+# ChromaDB Database
+db/
+
+# Uploaded PDFs
+uploads/
+
+# VS Code
+.vscode/
+
+# Streamlit Cache
+.streamlit/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
